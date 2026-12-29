@@ -1,33 +1,51 @@
-LIFE CARE - SQLITE VERSION
+# LIFE CARE – SUPABASE VERSION
+### Every Step Towards Better Health
 
-This version keeps the original Swing screens and replaces text-file data storage with SQLite.
-The database is created automatically at: [your user folder]/LifeCare/lifecare.db
-Prescription documents are still copied into [your user folder]/LifeCare/documents/; the database stores their paths and related medical record details.
-Doctor search opens Google search results in the browser. It does not connect to a doctor directory REST API.
+Life Care is a Java Swing desktop application designed to help users manage their health and daily lifestyle.
 
-REQUIREMENTS
+This version uses Supabase (PostgreSQL) as its cloud database and Supabase Authentication for user login and registration.
+
+## REQUIREMENTS
 - JDK 17 or newer
 - Apache Maven
-- Internet connection on the first Maven build to download SQLite JDBC
+- Internet connection
+- Supabase account
 
-RUN IN VS CODE
-1. Extract this folder.
-2. Open the LifeCare_SQLite folder (the folder containing pom.xml) in VS Code.
-3. Install the Java Extension Pack and Maven for Java extensions if needed.
-4. Open Terminal > New Terminal.
-5. Run: mvn clean compile
-6. Run: mvn exec:java
+## TECHNOLOGIES USED
+- Java
+- Java Swing
+- Supabase
+- PostgreSQL
+- REST API
+- Maven
 
-SQLITE TABLES CREATED
-- user_profile
+## MAIN FEATURES
+1. My Profile
+2. Daily Lifestyle
+3. Find Doctors
+4. Prescriptions
+5. Medicines
+6. Appointments
+7. Medical History
+8. Reports & Score
+
+## DATABASE TABLES
+- profiles
+- doctors
 - daily_lifestyle
 - activities
 - medicines
 - appointments
+- prescriptions
 - medical_records
 
-DATABASE LOCATION
-Windows: C:\\Users\\YOUR_USERNAME\\LifeCare\\lifecare.db
+## DATABASE CONNECTION
+The application connects to Supabase using its REST API and authenticated user access.
 
-IMPORTANT
-The existing data in old .txt and .properties files is not automatically imported. Keep a backup of the old LifeCare folder. New data entered in this version is stored in SQLite. Prescription files remain ordinary files in the documents folder, while their paths are recorded in the database.
+Supabase Authentication is used for login and registration.
+
+## IMPORTANT
+- Supabase configuration is stored separately in `supabase.properties`.
+- Do not upload private configuration or secret keys to GitHub.
+- Prescription documents are currently stored locally on the computer.
+- Doctor search opens Google search results in the browser.
