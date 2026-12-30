@@ -1,51 +1,39 @@
-# LIFE CARE – SUPABASE VERSION
+# 🌿 Life Care
 ### Every Step Towards Better Health
 
-Life Care is a Java Swing desktop application designed to help users manage their health and daily lifestyle.
+**Life Care** is a Java Swing-based health and lifestyle management application designed to help users build healthy habits and organize their personal health information.
 
-This version uses Supabase (PostgreSQL) as its cloud database and Supabase Authentication for user login and registration.
+## ✨ Features
+- 👤 Personal health profile
+- 💧 Daily lifestyle tracking
+- 🏥 Specialist doctor search
+- 📄 Prescription management
+- 💊 Medicine schedules and reminders
+- 📅 Doctor appointment management
+- 🩺 Medical history
+- 📊 Daily, weekly and monthly reports
+- 🎯 Lifestyle score and improvement suggestions
 
-## REQUIREMENTS
-- JDK 17 or newer
-- Apache Maven
-- Internet connection
-- Supabase account
-
-## TECHNOLOGIES USED
+## 🛠️ Technologies
 - Java
 - Java Swing
-- Supabase
-- PostgreSQL
-- REST API
-- Maven
+- SQLite
+- JDBC
+- Supabase Authentication
 
-## MAIN FEATURES
-1. My Profile
-2. Daily Lifestyle
-3. Find Doctors
-4. Prescriptions
-5. Medicines
-6. Appointments
-7. Medical History
-8. Reports & Score
+## 🎓 Project Information
+**Course:** Project on Java GUI Development (SWE-282)  
+**Department:** Software Engineering  
+**University:** Metropolitan University, Sylhet
 
-## DATABASE TABLES
-- profiles
-- doctors
-- daily_lifestyle
-- activities
-- medicines
-- appointments
-- prescriptions
-- medical_records
+### 👨‍💻 Developed By
+- Jakaria Ahmad Tamim
+- Shahria Shamon
+- Moinul Islam Abir
 
-## DATABASE CONNECTION
-The application connects to Supabase using its REST API and authenticated user access.
+---
 
-Supabase Authentication is used for login and registration.
+### 💚 Our Mission
+To encourage healthier lifestyles through better habits, simple tracking, and smarter health management.
 
-## IMPORTANT
-- Supabase configuration is stored separately in `supabase.properties`.
-- Do not upload private configuration or secret keys to GitHub.
-- Prescription documents are currently stored locally on the computer.
-- Doctor search opens Google search results in the browser.
+**Life Care — Your Health, Your Priority!**
