@@ -22,16 +22,16 @@ Life Care is a Java Swing-based health and lifestyle management application desi
 - Supabase Authentication
 
  🎓 Project Information
-**Course:** Project on Java GUI Development (SWE-282)  
-**Department:** Software Engineering  
-**University:** Metropolitan University, Sylhet
+Course: Project on Java GUI Development (SWE-282)  
+Department: Software Engineering  
+University: Metropolitan University, Sylhet
 
 👨‍💻 Developed By
-- Jakaria Ahmad Tamim
-- Shahria Shamon
-- Moinul Islam Abir
+- Jakaria Ahmad Tamim ( ID : 251-134-003 )
+- Shahria Shamon ( ID : 242-134-036 )
+- Moinul Islam Abir ( ID : 242-134-033 )
 
----
+
 
 💚 Our Mission
 To encourage healthier lifestyles through better habits, simple tracking, and smarter health management.
