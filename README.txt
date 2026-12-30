@@ -29,9 +29,9 @@ Life Care is a Java Swing-based health and lifestyle management application desi
 
  🎓 Project Information
 
-- **Course:** Project on Java GUI Development (SWE-282)
-- **Department:** Software Engineering
-- **University:** Metropolitan University, Sylhet
+- Course: Project on Java GUI Development (SWE-282)
+- Department: Software Engineering
+- University: Metropolitan University, Sylhet
 
 
 
